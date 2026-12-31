@@ -16,6 +16,7 @@ In other words, any conscious exceptions are acceptable, **but slop is not**. Bu
 
 ## Specific Guidelines
 
+* When visual visual content preferred color style is Black, White, Gray with *Avnet Brand Green* accent color hex code #41C363.
 * For items not mentioned in this or related docs, consult examples in this repo, pinned "flagship" Avent repos, or use your best judgment.
 * When editing README.md and other high churn file files, do not use Git's WYSIWYG editor. For there types of files lines to less than 120 characters.
   Break sentences into multi-line. The intent here is to easily see GIT diffs.
