@@ -18,7 +18,7 @@ In other words, any conscious exceptions are acceptable, **but slop is not**. Bu
 
 * Visual  content preferred color style is dark with Black, White, Gray, and Avnet Brand Green accent color hex code #41C363.
 * For items not mentioned in this or related docs, consult examples in this repo, pinned "flagship" Avent repos, or use your best judgment.
-* When editing README.md and other high churn file files, do not use Git's WYSIWYG editor. For there types of files lines to less than 120 characters.
+* When editing README.md and other high churn file files, do not use Git's WYSIWYG editor. For these types of files aim for less than 120 characters.
   Break sentences into multi-line. The intent here is to easily see GIT diffs.
 * Target readable width: up to about 160 columns (as well as comments). Over 160 is allowed for "I don't care to see this code often".
   For example one long cookie-cutter variable assignment or declaration.
